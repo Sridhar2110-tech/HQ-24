@@ -10,9 +10,9 @@ class script(object):
     FEATURES_TXT = """<b>🛠️ ʜᴇʀᴇ ᴀʀᴇ ᴍʏ ᴀᴠᴀɪʟᴀʙʟᴇ ꜰᴇᴀᴛᴜʀᴇꜱ 🛠️</b>"""
 
     ABOUT_TXT = """<b>╭───────────⍟
-├🤖 ᴍʏ ɴᴀᴍᴇ : <a href=https://t.me/{}>{}</a>
+├🤖 ᴍʏ ɴᴀᴍᴇ : <a href=https://t.me/MoviesdaXAdminBot{}>{}</a>
 ├👑 ᴏᴡɴᴇʀ : <a href={}>ᴏᴡɴᴇʀ</a>
-├👨‍💻 ᴅᴇᴠᴇʟᴏᴘᴇʀ : <a href=https://t.me/SilentXBotz>ꜱɪʟᴇɴᴛxʙᴏᴛᴢ </a>
+├👨‍💻 ᴅᴇᴠᴇʟᴏᴘᴇʀ : <a href=https://t.me/Moviesda_LinkZz </a>
 ├📕 ʟɪʙʀᴀʀʏ : <a href=https://github.com/pyrogram>ᴘʏʀᴏɢʀᴀᴍ</a>
 ├✏️ ʟᴀɴɢᴜᴀɢᴇ : <a href=https://www.python.org>ᴘʏᴛʜᴏɴ 3</a>
 ├💾 ᴅᴀᴛᴀʙᴀꜱᴇ : <a href=https://cloud.mongodb.com>ᴍᴏɴɢᴏ ᴅʙ</a>
@@ -243,8 +243,16 @@ class script(object):
 
 ᴍᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
     
-    CAPTION = """<b>{file_name}\n
-📤 ᴜᴘʟᴏᴀᴅᴇᴅ ʙʏ: <a href="https://t.me/SilentXBotz">SɪʟᴇɴᴛXʙᴏᴛᴢ</a></b>"""
+    CAPTION = """<b><a href="https://t.me/Moviesda_LinkZz"><b>🎬{file_name}</b></a>
+    
+<b><b>╭━━━〔 ✨ ᴊᴏɪɴ ᴜs ✨ 〕━━━╮</b>
+<b>┃</b> 🌟 <a href="https://t.me/Moviesda_LinkZz">@Moviesda_LinkZz</a>
+<b>┃</b> 🛡 <a href="https://t.me/+NIiMi0e1p6FmYjM1">@Moviesda_Backup_Office</a>
+<b>┃</b> 🍿 <a href="https://t.me/+o_w2Dp2FdcE5YmRl">@DailyMovieUpdate</a>
+<b>┃</b> 🔎 <a href="https://t.me/Moviesda_search_group_HD">@Movie Requests Group</a>
+<b>╰━━━〔 💫 ᴊᴏɪɴ ᴜs 💫 〕━━━╯</b></b>
+
+<b>🚀 Join Now ➜ <a href="https://t.me/Moviesda_LinkZz">Moviesda_LinkZz</a> ❤️</b></b>"""
 
     IMDB_TEMPLATE_TXT = """
 <b>🎬 ᴛɪᴛʟᴇ: <a href={url}>{title}</a>
@@ -265,11 +273,12 @@ class script(object):
 🛠️ ᴠᴇʀꜱɪᴏɴ: <code>v4.3 [ ꜱᴛᴀʙʟᴇ ]</code>
 </b>"""
     LOGO = r"""
-  ____  _ _            _  __  ______        _       
- / ___|(_) | ___ _ __ | |_\ \/ / __ )  ___ | |_ ____
- \___ \| | |/ _ \ '_ \| __|\  /|  _ \ / _ \| __|_  /
-  ___) | | |  __/ | | | |_ /  \| |_) | (_) | |_ / / 
- |____/|_|_|\___|_| |_|\__/_/\_\____/ \___/ \__/___|
+███╗░░░███╗░█████╗░██╗░░░██╗██╗███████╗░██████╗░██████╗░░█████╗░██╗░░██╗██████╗░░█████╗░████████╗
+████╗░████║██╔══██╗██║░░░██║██║██╔════╝██╔════╝██╔══██╗██╔══██╗╚██╗██╔╝██╔══██╗██╔══██╗╚══██╔══╝
+██╔████╔██║██║░░██║╚██╗░██╔╝██║█████╗░░╚█████╗░██║░░██║███████║░╚███╔╝░██████╦╝██║░░██║░░░██║░░░
+██║╚██╔╝██║██║░░██║░╚████╔╝░██║██╔══╝░░░╚═══██╗██║░░██║██╔══██║░██╔██╗░██╔══██╗██║░░██║░░░██║░░░
+██║░╚═╝░██║╚█████╔╝░░╚██╔╝░░██║███████╗██████╔╝██████╔╝██║░░██║██╔╝╚██╗██████╦╝╚█████╔╝░░░██║░░░
+╚═╝░░░░░╚═╝░╚════╝░░░░╚═╝░░░╚═╝╚══════╝╚═════╝░╚═════╝░╚═╝░░╚═╝╚═╝░░╚═╝╚═════╝░░╚════╝░░░░╚═╝░░░
                                                                                                                                                                             
 𝙱𝙾𝚃 𝚆𝙾𝚁𝙺𝙸𝙽𝙶 𝙿𝚁𝙾𝙿𝙴𝚁𝙻𝚈...."""
 
