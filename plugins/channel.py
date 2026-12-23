@@ -22,23 +22,22 @@ CAPTION_LANGUAGES = ["Bhojpuri", "Hindi", "Bengali", "Tamil", "English", "Bangla
 
 DEFAULT_IMAGE_URL = "https://te.legra.ph/file/88d845b4f8a024a71465d.jpg"
 
-SILENTX_PREMIUM_UPDATE = """
-<blockquote>🎬 𝕻ℝ𝔼𝕄𝕀𝕌𝕄 𝕄𝕆𝕍𝕀𝔼 𝕌ℙ𝔻𝔸𝕋𝔼 🎥</blockquote>
+MOVIESDAXBOT_PREMIUM_UPDATE = """
+<blockquote>🎬 Pʀᴇᴍɪᴜᴍ Mᴏᴠɪᴇ Uᴘᴅᴀᴛᴇ 🎥</blockquote>
 
 <b><u>{}</u></b> <code>#{}</code>
 
-<code>━━━━━━━━━━━━━━━━━━</code>
-<b>🔈 Audio</b>: {}
-<b>📺 Format</b>: {}
+<code>┌───────────────┐</code>
+🎧 <b>Audio:</b> {}
+📺 <b>Quality:</b> {}
+🎭 <b>Director:</b> {}
+📅 <b>Release:</b> {}
+⭐ <b>IMDb:</b> {}/10
+🗳️ <b>Votes:</b> {}
+🏷️ <b>Genre:</b> {}
+<code>└───────────────┘</code>
 
-<code>━━━━━━━━━━━━━━━━━━</code>
-<b>🎭 Director</b>: {}
-<b>📅 Release</b>: {}
-<b>⭐ IMDb</b>: {}/10 (<code>{}</code> votes)
-<b>🏷️ Genres</b>: {}
-<code>━━━━━━━━━━━━━━━━━━</code>
-
-<b>⚡ Powered By @SilentXBotz</b>
+<b>⚡ Powered By 🔹@Moviesda_LinkZz🔹</b>
 """
 
 notified_movies = set()
