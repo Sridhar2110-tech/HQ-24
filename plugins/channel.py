@@ -59,7 +59,7 @@ async def media(bot, message):
     async with media_process_lock:
         try:
             success, Moviesdaxbotz = await save_file(media)
-            if success and silentxbotz == 1 and await get_status(bot.me.id):            
+            if success and Moviesdaxbotz == 1 and await get_status(bot.me.id):            
                 await send_movie_update(bot, file_name=media.file_name, caption=media.caption)
                 
         except Exception as e:
