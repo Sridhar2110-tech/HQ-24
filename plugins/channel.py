@@ -58,7 +58,7 @@ async def media(bot, message):
 
     async with media_process_lock:
         try:
-            success, silentxbotz = await save_file(media)
+            success, Moviesdaxbotz = await save_file(media)
             if success and silentxbotz == 1 and await get_status(bot.me.id):            
                 await send_movie_update(bot, file_name=media.file_name, caption=media.caption)
                 
@@ -93,7 +93,7 @@ async def send_movie_update(bot, file_name, caption):
         if not director or not director.strip():
             director = "N/A"
             
-        full_caption = SILENTX_PREMIUM_UPDATE.format(
+        full_caption = MOVIESDAX_PREMIUM_UPDATE.format(
             escape_html(tmdb_data["title"]),
             tmdb_data["kind"],
             escape_html(language),
