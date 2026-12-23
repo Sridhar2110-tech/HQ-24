@@ -68,13 +68,13 @@ TUTORIAL = environ.get("TUTORIAL", "https://t.me/how_to_download_moviesda/75")
 TUTORIAL_2 = environ.get("TUTORIAL_2", "https://t.me/how_to_download_moviesda/75")
 TUTORIAL_3 = environ.get("TUTORIAL_3", "https://t.me/how_to_download_moviesda/75")
 
-SHORTENER_API = environ.get("SHORTENER_API", "")
+SHORTENER_API = environ.get("SHORTENER_API", "6d26f83c2a0277380a91c8c2a9c6ea67bcdec0a6")
 SHORTENER_WEBSITE = environ.get("SHORTENER_WEBSITE", "arolinks.com")
 
-SHORTENER_API2 = environ.get("SHORTENER_API2", "")
+SHORTENER_API2 = environ.get("SHORTENER_API2", "6d26f83c2a0277380a91c8c2a9c6ea67bcdec0a6")
 SHORTENER_WEBSITE2 = environ.get("SHORTENER_WEBSITE2", "arolinks.com")
 
-SHORTENER_API3 = environ.get("SHORTENER_API3", "")
+SHORTENER_API3 = environ.get("SHORTENER_API3", "6d26f83c2a0277380a91c8c2a9c6ea67bcdec0a6")
 SHORTENER_WEBSITE3 = environ.get("SHORTENER_WEBSITE3", "arolinks.com")
 
 TWO_VERIFY_GAP = int(environ.get('TWO_VERIFY_GAP', "1200"))
