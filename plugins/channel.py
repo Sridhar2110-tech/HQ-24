@@ -22,7 +22,7 @@ CAPTION_LANGUAGES = ["Bhojpuri", "Hindi", "Bengali", "Tamil", "English", "Bangla
 
 DEFAULT_IMAGE_URL = "https://te.legra.ph/file/88d845b4f8a024a71465d.jpg"
 
-MOVIESDAXBOT_PREMIUM_UPDATE = """
+MOVIESDAX_PREMIUM_UPDATE = """
 <blockquote>🎬 Pʀᴇᴍɪᴜᴍ Mᴏᴠɪᴇ Uᴘᴅᴀᴛᴇ 🎥</blockquote>
 
 <b><u>{}</u></b> <code>#{}</code>
