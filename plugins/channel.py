@@ -35,9 +35,12 @@ MOVIESDAX_PREMIUM_UPDATE = """
 🏷️ <b>Genre:</b> {}
 <code>└──────────────────┘</code>
 
-<b>『 MOVIES REQUEST GROUP 』</b>
-<b> 🎬 𝐌𝐨𝐯𝐢𝐞 𝐒𝐞𝐚𝐫𝐜𝐡 𝐆𝐫𝐨𝐮𝐩 #𝟐𝐤𝟐𝟕❤️‍🩹 ✨ #𝐇𝐃 𝐌𝐨𝐯𝐢𝐞 ➥ @Moviesda_search_group_HD </b>
-<b> 🎥 𝐌𝐨𝐯𝐢𝐞 𝐒𝐞𝐚𝐫𝐜𝐡 𝐆𝐫𝐨𝐮𝐩 #𝟐𝐤𝟐𝟕❤️‍🩹 🔥 #𝐇𝐐 𝐓𝐡𝐞𝐚𝐭𝐫𝐞 𝐌𝐨𝐯𝐢𝐞 ➥ @Moviesda_search_group_HQ </b>
+<blockquote>🎬 『 𝐌𝐎𝐕𝐈𝐄𝐒 𝐑𝐄𝐐𝐔𝐄𝐒𝐓 𝐆𝐑𝐎𝐔𝐏 』 🍿</blockquote>
+
+<b> 🎬 𝐌𝐨𝐯𝐢𝐞 𝐒𝐞𝐚𝐫𝐜𝐡 𝐆𝐫𝐨𝐮𝐩 #𝟐𝐤𝟐𝟕❤️‍🩹 ✨ #𝐇𝐃 𝐌𝐨𝐯𝐢𝐞 </b>
+<b> ➥ @Moviesda_search_group_HD </b>
+<b> 🎥 𝐌𝐨𝐯𝐢𝐞 𝐒𝐞𝐚𝐫𝐜𝐡 𝐆𝐫𝐨𝐮𝐩 #𝟐𝐤𝟐𝟕❤️‍🩹 🔥 #𝐇𝐐 𝐓𝐡𝐞𝐚𝐭𝐫𝐞 𝐌𝐨𝐯𝐢𝐞 </b>
+<b> ➥ @Moviesda_search_group_HQ </b>
 
 <b>⚡ Powered By 🔹@Moviesda_LinkZz🔹</b>
 """
