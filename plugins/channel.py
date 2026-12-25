@@ -25,7 +25,7 @@ DEFAULT_IMAGE_URL = "https://te.legra.ph/file/88d845b4f8a024a71465d.jpg"
 MOVIESDAX_PREMIUM_UPDATE = """
 <blockquote>🎬 𝐃𝐀𝐈𝐋𝐘 𝐌𝐎𝐕𝐈𝐄 𝐔𝐏𝐃𝐀𝐓𝐄𝐒 🎥</blockquote>
 
-<b><u>{}</u></b> <code>#{}</code>
+<b><u>{}</u></b> <code>#{}</code>🗓️ <b>Year:</b> {}
 
 <code>┌──────────────────┐</code>
 🎧 <b>Audio:</b> {}
