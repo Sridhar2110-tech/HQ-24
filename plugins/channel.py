@@ -23,19 +23,21 @@ CAPTION_LANGUAGES = ["Bhojpuri", "Hindi", "Bengali", "Tamil", "English", "Bangla
 DEFAULT_IMAGE_URL = "https://te.legra.ph/file/88d845b4f8a024a71465d.jpg"
 
 MOVIESDAX_PREMIUM_UPDATE = """
-<blockquote>🎬 Pʀᴇᴍɪᴜᴍ Mᴏᴠɪᴇ Uᴘᴅᴀᴛᴇ 🎥</blockquote>
+<blockquote>🎬 𝐃𝐀𝐈𝐋𝐘 𝐌𝐎𝐕𝐈𝐄 𝐔𝐏𝐃𝐀𝐓𝐄𝐒 🎥</blockquote>
 
 <b><u>{}</u></b> <code>#{}</code>
 
-<code>┌───────────────┐</code>
+<code>┌──────────────────┐</code>
 🎧 <b>Audio:</b> {}
 📺 <b>Quality:</b> {}
 🎭 <b>Director:</b> {}
 📅 <b>Release:</b> {}
-⭐ <b>IMDb:</b> {}/10
-🗳️ <b>Votes:</b> {}
 🏷️ <b>Genre:</b> {}
-<code>└───────────────┘</code>
+<code>└──────────────────┘</code>
+
+<b>『 MOVIES REQUEST GROUP 』</b>
+<b> 🎬 𝐌𝐨𝐯𝐢𝐞 𝐒𝐞𝐚𝐫𝐜𝐡 𝐆𝐫𝐨𝐮𝐩 #𝟐𝐤𝟐𝟕❤️‍🩹 ✨ #𝐇𝐃 𝐌𝐨𝐯𝐢𝐞 ➥ @Moviesda_search_group_HD </b>
+<b> 🎥 𝐌𝐨𝐯𝐢𝐞 𝐒𝐞𝐚𝐫𝐜𝐡 𝐆𝐫𝐨𝐮𝐩 #𝟐𝐤𝟐𝟕❤️‍🩹 🔥 #𝐇𝐐 𝐓𝐡𝐞𝐚𝐭𝐫𝐞 𝐌𝐨𝐯𝐢𝐞 ➥ @Moviesda_search_group_HQ </b>
 
 <b>⚡ Powered By 🔹@Moviesda_LinkZz🔹</b>
 """
