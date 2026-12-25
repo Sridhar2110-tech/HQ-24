@@ -1,21 +1,21 @@
 <p align="center">
-  <img src="https://github.com/NBBotz/Images/blob/main/Lucia-Filter-Bot.jpeg">
+  <img src="https://files.catbox.moe/dxe65o.jpg">
 </p>
 
-<h1 align="center">Lucia Filter Bot</h1>
+<h1 align="center">Moviesda Filter Bot</h1>
 
 <p align="center">
-  <a href="https://t.me/SilentXBotz">
+  <a href="https://t.me/Moviesda_LinkZz">
     <img src="https://img.shields.io/badge/Join-Support%20Group-blue?style=for-the-badge&logo=telegram">
   </a>
-  <a href="http://t.me/Lucia_Filter_Bot">
+  <a href="https://t.me/Moviesda_LinkZz">
     <img src="https://img.shields.io/badge/Demo%20Bot-Click%20Here-green?style=for-the-badge&logo=telegram">
   </a>
 </p>
 
 ---
 
-## Features  
+## Features 
 
 - ✅ Supports Double Databases (Auto-Switch When Primary DB Is Running Low.)  
 - 🔍 Fast And Efficient File Searching With Pagination  
