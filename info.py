@@ -17,7 +17,7 @@ def is_enabled(value, default):
 SESSION = environ.get('SESSION', 'Moviesda_Search')
 API_ID = int(environ.get('API_ID', '21757905'))
 API_HASH = environ.get('API_HASH', '5631e91f55477ccbe38e373643dd11ae')
-BOT_TOKEN = environ.get('BOT_TOKEN', "8416114499:AAHjGStRvjUVVgmNhzLwQxJbBlwZLpZhZo8")
+BOT_TOKEN = environ.get('BOT_TOKEN', "8524551620:AAG3udoB72RypbfLx3CGc7o6KSoRZw9-qko")
 
 CACHE_TIME = int(environ.get('CACHE_TIME', 300))
 USE_CAPTION_FILTER = bool(environ.get('USE_CAPTION_FILTER', True))
@@ -30,19 +30,19 @@ SUBSCRIPTION = (environ.get('SUBSCRIPTION', 'https://telegra.ph/file/f983d857f3c
 FSUB_IMG = (environ.get('FSUB_IMG', 'https://i.ibb.co/cShkPjcZ/x.jpg')).split() 
 
 ADMINS = [int(admin) if id_pattern.search(admin) else admin for admin in environ.get('ADMINS', '2057229350').split()] 
-CHANNELS = [int(ch) if id_pattern.search(ch) else ch for ch in environ.get('CHANNELS', '-1002567249655 -1003624904587 -1002698407298 -1002752247351').split()]
+CHANNELS = [int(ch) if id_pattern.search(ch) else ch for ch in environ.get('CHANNELS', '-1003373261624').split()]
 LOG_CHANNEL = int(environ.get('LOG_CHANNEL', '-1002633593906'))  
 BIN_CHANNEL = int(environ.get('BIN_CHANNEL', '-1002560402025'))  
 MOVIE_UPDATE_CHANNEL = int(environ.get('MOVIE_UPDATE_CHANNEL', '-1002372759576'))  
 PREMIUM_LOGS = int(environ.get('PREMIUM_LOGS', '-1002604599918')) 
 auth_grp = environ.get('AUTH_GROUP')
 AUTH_GROUPS = [int(ch) for ch in auth_grp.split()] if auth_grp else None
-reqst_channel = environ.get('REQST_CHANNEL_ID', '-1003223394389') 
+reqst_channel = environ.get('REQST_CHANNEL_ID', '-1004494153555') 
 REQST_CHANNEL = int(reqst_channel) if reqst_channel and id_pattern.search(reqst_channel) else None
 support_chat_id = environ.get('SUPPORT_CHAT_ID', '-1004331219681') 
 SUPPORT_CHAT_ID = int(support_chat_id) if support_chat_id and id_pattern.search(support_chat_id) else None
 
-DATABASE_URI = environ.get('DATABASE_URI', "mongodb+srv://sridharlogavani2003_db_user:3shfdECKXroR4CPq@cluster0.84bxhlw.mongodb.net/")
+DATABASE_URI = environ.get('DATABASE_URI', "mongodb+srv://sridharlogavani2003_db_user:QiirusDj2AtRAgvc@cluster0.d4dbezn.mongodb.net/")
 DATABASE_NAME = environ.get('DATABASE_NAME', "Cluster0")
 COLLECTION_NAME = environ.get('COLLECTION_NAME', 'MoviesdaXBotz_files')
 
@@ -51,12 +51,12 @@ MULTIPLE_DB = is_enabled(os.environ.get('MULTIPLE_DB', "False"), False) # Type T
 DATABASE_URI2 = environ.get('DATABASE_URI2', "")
 DB_CHANGE_LIMIT = int(environ.get('DB_CHANGE_LIMIT', "432")) 
 
-GRP_LNK = environ.get('GRP_LNK', 'https://t.me/Moviesda_search_group_HD')
+GRP_LNK = environ.get('GRP_LNK', 'https://t.me/Moviesda_search_group_HQ')
 CHNL_LNK = environ.get('CHNL_LNK', 'https://t.me/+3HeZBTM1a1JmZTdl')
 OWNER_LNK = environ.get('OWNER_LNK', 'https://t.me/MoviesdaXAdminBot')
 UPDATE_CHANNEL_LNK = environ.get('UPDATE_CHANNEL_LNK', 'https://t.me/+V-f7I5ehuzljMzdl')
 
-AUTH_CHANNEL = environ.get("AUTH_CHANNEL", "-1002420751159") # add multiple channels here, separated by single space
+AUTH_CHANNEL = environ.get("AUTH_CHANNEL", "-1002420751159 -1004494153555") # add multiple channels here, separated by single space
 AUTH_REQ_CHANNEL = environ.get('AUTH_REQ_CHANNEL', '-1002420751159')
 
 IS_VERIFY = is_enabled('IS_VERIFY', True)
@@ -161,9 +161,9 @@ else:
     ON_HEROKU = False
 HAS_SSL = bool(getenv('HAS_SSL', False))
 if HAS_SSL:
-    URL = "https://alright-emmalee-rcinemass-e2ccb202.cloud.mistral.run/".format(FQDN)
+    URL = "".format(FQDN)
 else:
-    URL = "https://alright-emmalee-rcinemass-e2ccb202.cloud.mistral.run/".format(FQDN)
+    URL = "".format(FQDN)
 
 
 REACTIONS = ["🤝", "😇", "🤗", "😍", "👍", "🎅", "😐", "🥰", "🤩", "😱", "🤣", "😘", "👏", "😛", "😈", "🎉", "⚡️", "🫡", "🤓", "😎", "🏆", "🔥", "🤭", "🌚", "🆒", "👻", "😁"]
