@@ -161,9 +161,9 @@ else:
     ON_HEROKU = False
 HAS_SSL = bool(getenv('HAS_SSL', False))
 if HAS_SSL:
-    URL = "".format(FQDN)
+    URL = "https://professional-donella-movieblaster-db7c3514.cloud.mistral.run/".format(FQDN)
 else:
-    URL = "".format(FQDN)
+    URL = "https://professional-donella-movieblaster-db7c3514.cloud.mistral.run/".format(FQDN)
 
 
 REACTIONS = ["🤝", "😇", "🤗", "😍", "👍", "🎅", "😐", "🥰", "🤩", "😱", "🤣", "😘", "👏", "😛", "😈", "🎉", "⚡️", "🫡", "🤓", "😎", "🏆", "🔥", "🤭", "🌚", "🆒", "👻", "😁"]
